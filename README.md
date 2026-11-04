@@ -79,10 +79,6 @@ Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. M
 
 </div>
 
----|---|
-| 📚 **Plataforma de Estudos** | Um ambiente para aprendizado e prática na criação de programas e sistemas. |
-| 🏭 **Prototipagem Automatizada** | Um modelo funcional de centro de distribuição automatizado em escala reduzida. |
-
 ---
 
 ## 📊 Estatísticas

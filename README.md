@@ -16,7 +16,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. Meu trabalho é olhar para um processo, entender onde se perde tempo e transformar isso em sistemas que trabalham sozinhos: do chão de fábrica ao código. <br>
+Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. Meu trabalho é olhar para um processo, entender onde há possibilidade de melhoria e automatizar a nosso favor: da produção ao código. <br/>
 
 ### ⚙️ O que um especialista em automação faz?
 

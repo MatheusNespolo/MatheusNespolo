@@ -40,8 +40,46 @@ Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. M
 
 ## 🚧 Projetos em desenvolvimento
 
-| Projeto | Descrição |
-|---|---|
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/MatheusNespolo/beckhoff-academy-br">
+        <img src="https://skillicons.dev/icons?i=ts,nextjs,react&theme=dark" alt="TypeScript, Next.js, React" /><br/>
+        <b>Beckhoff Academy BR</b>
+      </a><br/>
+      <sub>Plataforma de estudos de TwinCAT/Beckhoff, baseada nas Application Notes e nos vídeos da Beckhoff Brasil.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/MatheusNespolo/DataFlowInventory">
+        <img src="https://skillicons.dev/icons?i=arduino,cpp,js,grafana,prometheus&theme=dark" alt="Arduino, C++, JavaScript, Grafana, Prometheus" /><br/>
+        <b>Data Flow Inventory</b>
+      </a><br/>
+      <sub>Protótipo IoT de centro de distribuição automatizado: Arduino + ESP32, MQTT, dashboard em tempo real e observabilidade.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/MatheusNespolo/dataflow-inventory-site">
+        <img src="https://skillicons.dev/icons?i=nextjs,ts,threejs&theme=dark" alt="Next.js, TypeScript, Three.js" /><br/>
+        <b>Data Flow Inventory · Site</b>
+      </a><br/>
+      <sub>Página de apresentação do projeto com cena 3D e animações.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/MatheusNespolo/SportConceito">
+        <img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="JavaScript, HTML, CSS" /><br/>
+        <b>Sport Conceito</b>
+      </a><br/>
+      <sub>Site funcional para uma loja de roupas.</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---|---|
 | 📚 **Plataforma de Estudos** | Um ambiente para aprendizado e prática na criação de programas e sistemas. |
 | 🏭 **Prototipagem Automatizada** | Um modelo funcional de centro de distribuição automatizado em escala reduzida. |
 
@@ -52,13 +90,9 @@ Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. M
 <div align="center">
 
 <a href="https://github.com/MatheusNespolo">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matheusnespolo&show_icons=true&theme=radical&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusnespolo&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
 </a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=matheusnespolo&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+<img height="170" src="https://streak-stats.demolab.com/?user=matheusnespolo&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 

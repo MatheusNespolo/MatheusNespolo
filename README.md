@@ -86,9 +86,8 @@ Sou desenvolvedor apaixonado por tecnologia e **especialista em automação**. M
 <div align="center">
 
 <a href="https://github.com/MatheusNespolo">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusnespolo&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=matheusnespolo&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </a>
-<img height="170" src="https://streak-stats.demolab.com/?user=matheusnespolo&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 
